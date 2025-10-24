@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Section</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 0;
+    }
+
+      .oni{
+      width: 80px;
+    }
+
+    header {
+      background-color: #5b2b5d;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      font-weight: 800;
+      font-size: larger;
+    }
+
+    .search-box input {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 3px;
+    }
+
+    .about-section {
+      max-width: 850px;
+      margin: 40px auto 0 auto;
+      padding: 20px;
+      background: #fff;
+    }
+    .about-header {
+      text-align: center;
+      font-size: 1.7em;
+      margin-bottom: 20px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .about-box {
+      border: 4px solid #bcbcbc;
+      padding: 0;
+      display: flex;
+      align-items: stretch;
+      margin-bottom: 35px;
+    }
+    .about-content {
+      flex: 1.5;
+      padding: 38px 28px 28px 28px;
+    }
+    .about-content h2 {
+      font-size: 1.3em;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    .about-content p {
+      font-size: 1em;
+      margin-bottom: 7px;
+      color: #2d2d2d;
+    }
+    .about-image {
+      flex: 1;
+      min-width: 250px;
+      background: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    
+    .advisory-section {
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .advisory-title {
+      font-size: 1.25em;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .advisory-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .advisor-photo {
+      border: 5px solid #768ae9;
+      border-radius: 50%;
+      overflow: hidden;
+      width: 160px;
+      height: 160px;
+      margin-right: 38px;
+      flex-shrink: 0;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .advisor-photo img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+    .advisor-details {
+      text-align: left;
+      max-width: 350px;
+    }
+    .advisor-name {
+      color: #6162e6;
+      font-size: 1.1em;
+      font-weight: bold;
+      margin-top: 13px;
+    }
+    .advisor-title {
+      font-size: 1em;
+      color: #1e1e1e;
+      margin-bottom: 11px;
+    }
+    .advisor-details p {
+      margin-bottom: 8px;
+      font-size: 1em;
+      color: #2a2a2a;
+    }
+    .advisor-details a {
+      color: #3e52c2;
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    footer {
+      background: #5b3453;
+      color: #fff;
+      padding: 40px 0 0 0;
+      font-family: sans-serif;
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .footer-column {
+      min-width: 200px;
+      margin-bottom: 25px;
+    }
+    .footer-column h3 {
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      line-height: 2;
+      margin: 0;
+    }
+    .footer-column ul li {
+      font-size: 1em;
+      margin-bottom: 2px;
+      letter-spacing: 0.2px;
+    }
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+    .footer-contact span {
+      display: inline-block;
+      margin-right: 9px;
+      font-size: 1.25em;
+      min-width: 22px;
+    }
+    .footer-divider {
+      margin: 30px 0 20px 0;
+      border: none;
+      border-top: 1px solid #e0c5da;
+    }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 20px;
+      font-size: 0.95em;
+    }
+    .footer-social-icons {
+      display: flex;
+      gap: 12px;
+    }
+    .footer-social-icons span {
+      background: #fff;
+      color: #5b3453;
+      padding: 7px 10px;
+      border-radius: 4px;
+      font-size: 1.35em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer-social-icons i {
+      font-size: 1.1em;
+    }
+    @media (max-width: 800px) {
+      .footer-container {
+        flex-direction: column;
+        gap: 40px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+    a i{
+      font-size: 24px;
+      color: #fff;
+      transition: 0.3s;
+    }
+   
+    </style>
+</head>
+<body>
+    <header>
+    <img class="oni" src="logo.png" alt="">
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search" />
+    </div>
+    <a href="signup.html"><i class="fa-solid fa-user"></i></a>
+  </header>
+
+    <div class="about-section">
+    <div class="about-header">ABOUT US</div>
+    <div class="about-box">
+      <div class="about-content">
+        <h2>Quality Professionals For All Your Makeup And Hairstyling Needs</h2>
+        <p>Get Reliable And Quality Service From Certified Professionals With Satisfaction Guaranteed!</p>
+        <p>At BookingMyna All Our Professionals Are Qualified, Trained And Certified. Our Professionals Are On-Boarded Only On A Thorough Evaluation And Passed By A Quality Score Given By A Senior Advisory Panel Who Happen To Be The Best In The Industry.</p>
+        <p>Not Only That, We Also Have Customer Protection Included, Where Customers Enjoy A Replacement Guarantee On All Replacement Requests Raised At Least 48 Hours Before The Booked Event Day. Guaranteed Reversal Of Any Advance Payments Done By Client In An Event Of No Show From Any Booked Professional From BookingMyna.</p>
+        <p>Happy Customers And Professionals Are Our Motto.</p>
+      </div>
+      <div class="about-image">
+        <img src="about 1.jpg" alt="Makeup Artist Working">
+        
+      </div>
+    </div>
+  </div>
+  <div class="advisory-section">
+    <div class="advisory-title">Our Advisory Partners</div>
+    <div class="advisory-box">
+      <div class="advisor-photo">
+        <img src="about.jpg" alt="Sathyasree Sutari">
+        
+      </div>
+      <div class="advisor-details">
+        <div class="advisor-name">Sathyasree Sutari</div>
+        <div class="advisor-title">Course Director & Celebrity Makeup Artist</div>
+        <p>All Our Professionals Have Passed A Quality Score Set By One Of The Top Rated Academies In The Country, First Foundation PRO.</p>
+        <p>Professionals Are Also Mentored On Quality Servicing Guidelines By <a href="#">First Foundation PRO</a>.</p>
+      </div>
+    </div>
+  </div> <br><br>
+
+  <footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Portfolio</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Services</h3>
+      <ul>
+        <li>Mission</li>
+        <li>Integrations</li>
+        <li>Features</li>
+        <li>Pricing</li>
+        <li>Industries</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Other Links</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Testimonials</li>
+        <li>Privacy Policy</li>
+        <li>Cancellation and Refund</li>
+        <li>Terms of Service</li>
+      </ul>
+    </div>
+    <div class="footer-column footer-contact">
+      <h3>Contact Info</h3>
+      <ul>
+        <li><span><i class="fas fa-map-marker-alt"></i></span>8-2-686/DR/9, Banjara Hills, Hyderabad,<br>Telangana 500034</li>
+        <li><span><i class="fas fa-phone"></i></span>+91-869-011-0011</li>
+        <li><span><i class="fas fa-envelope"></i></span>bookingmyna@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom">
+    <div>© 2008–2025 Makeover booking service. All Rights Reserved</div>
+    <div class="footer-social-icons">
+      <span><i class="fab fa-instagram"></i></span>
+      <span><i class="fab fa-twitter"></i></span>
+      <span><i class="fas fa-envelope"></i></span>
+      <span><i class="fab fa-facebook-f"></i></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

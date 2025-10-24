@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+    body {
+      background: #e7d8e7;
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+     .oni{
+      width: 80px;
+    }
+
+    header {
+      background-color: #5b2b5d;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      font-weight: 800;
+      font-size: larger;
+    }
+
+    .search-box input {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 3px;
+    }
+    .main{
+         display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .container {
+      background: none;
+      width: 100%;
+      max-width: 350px;
+      margin-top: 60px;
+      text-align: center;
+     
+      
+    }
+    h2 {
+      margin-bottom: 18px;
+      font-size: 2em;
+    }
+    .subtitle {
+      margin-bottom: 30px;
+      font-size: 1.1em;
+    }
+    .subtitle a {
+      color: #433ba2;
+      text-decoration: underline;
+    }
+    .form-group {
+      margin-bottom: 22px;
+      text-align: left;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1em;
+    }
+    input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 10px 5px;
+      font-size: 1em;
+      border: none;
+      border-bottom: 1.5px solid #444;
+      background: transparent;
+      margin-bottom: 10px;
+      outline: none;
+    }
+    .checkbox-group {
+      background: #e2e2e2;
+      border-radius: 4px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      justify-content: left;
+    }
+    .checkbox-group input[type="checkbox"] {
+      margin-right: 10px;
+      width: 20px;
+      height: 20px;
+    }
+    button {
+      width: 100%;
+      padding: 12px 0;
+      background: #a29bfe;
+      border: none;
+      color: #fff;
+      font-size: 1.1em;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 20px;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #6c63ff;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      margin: 24px 0 10px 0;
+    }
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #aaa;
+    }
+    .divider:not(:empty)::before {
+      margin-right: 10px;
+    }
+    .divider:not(:empty)::after {
+      margin-left: 10px;
+    }
+    .social-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 8px;
+    }
+    .social-button {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid #ddd;
+      cursor: pointer;
+      font-size: 1.2em;
+      transition: box-shadow 0.2s;
+    }
+    .social-button:hover {
+      box-shadow: 0 0 10px #aaa;
+    }
+    footer {
+      background: #5b3453;
+      color: #fff;
+      padding: 40px 0 0 0;
+      font-family: sans-serif;
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .footer-column {
+      min-width: 200px;
+      margin-bottom: 25px;
+    }
+    .footer-column h3 {
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      line-height: 2;
+      margin: 0;
+    }
+    .footer-column ul li {
+      font-size: 1em;
+      margin-bottom: 2px;
+      letter-spacing: 0.2px;
+    }
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+    .footer-contact span {
+      display: inline-block;
+      margin-right: 9px;
+      font-size: 1.25em;
+      min-width: 22px;
+    }
+    .footer-divider {
+      margin: 30px 0 20px 0;
+      border: none;
+      border-top: 1px solid #e0c5da;
+    }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 20px;
+      font-size: 0.95em;
+    }
+    .footer-social-icons {
+      display: flex;
+      gap: 12px;
+    }
+    .footer-social-icons span {
+      background: #fff;
+      color: #5b3453;
+      padding: 7px 10px;
+      border-radius: 4px;
+      font-size: 1.35em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer-social-icons i {
+      font-size: 1.1em;
+    }
+    @media (max-width: 800px) {
+      .footer-container {
+        flex-direction: column;
+        gap: 40px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+    <header>
+    <img class="oni" src="logo.png" alt="">
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search" />
+    </div>
+    <i class="fa-solid fa-user"></i>
+  </header>
+    <div class="main">
+    <div class="container">
+        <h2>Sign Up</h2>
+    </div>
+    <div class="subtitle">
+        Already Member?<a href="login.html">Login</a>
+    </div>
+    <form>
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" required>
+        </div>
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" required>
+        </div>
+        <div class="checkbox-group">
+            <input type="checkbox" id="robot" required>
+            <label for="robot">i'am not robot</label>
+        </div>
+        <button type="submit">Sign Up</button>
+    </form>
+    <div class="divider">or sign up with</div>
+    <div class="social-buttons">
+        <i class="fa-brands fa-google"></i>
+        <i class="fa-brands fa-facebook-f"></i>
+    </div>
+    </div> <br><br><br>
+
+     <footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Portfolio</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Services</h3>
+      <ul>
+        <li>Mission</li>
+        <li>Integrations</li>
+        <li>Features</li>
+        <li>Pricing</li>
+        <li>Industries</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Other Links</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Testimonials</li>
+        <li>Privacy Policy</li>
+        <li>Cancellation and Refund</li>
+        <li>Terms of Service</li>
+      </ul>
+    </div>
+    <div class="footer-column footer-contact">
+      <h3>Contact Info</h3>
+      <ul>
+        <li><span><i class="fas fa-map-marker-alt"></i></span>8-2-686/DR/9, Banjara Hills, Hyderabad,<br>Telangana 500034</li>
+        <li><span><i class="fas fa-phone"></i></span>+91-869-011-0011</li>
+        <li><span><i class="fas fa-envelope"></i></span>bookingmyna@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom">
+    <div>© 2008–2025 Makeover booking service. All Rights Reserved</div>
+    <div class="footer-social-icons">
+      <span><i class="fab fa-instagram"></i></span>
+      <span><i class="fab fa-twitter"></i></span>
+      <span><i class="fas fa-envelope"></i></span>
+      <span><i class="fab fa-facebook-f"></i></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

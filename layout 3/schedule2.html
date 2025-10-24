@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule Your Service</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background-color: #e9d8f4;
+      font-family: Arial, sans-serif;
+     
+    }
+    .oni{
+      width: 80px;
+    }
+
+    header {
+      background-color: #5b2b5d;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      font-weight: 800;
+      font-size: larger;
+    }
+
+    .search-box input {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 3px;
+    }
+    
+    .main{
+         display: flex;
+      justify-content: center;
+      align-items: center;
+     
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      width: 900px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .back {
+      color: #555;
+      font-size: 14px;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    p {
+      text-align: center;
+      color: #444;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid #bbb;
+      padding-top: 20px;
+    }
+
+    .column {
+      width: 45%;
+    }
+
+    .column label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .date-box {
+      border: 1px solid #aaa;
+      border-radius: 6px;
+      padding: 10px;
+      width: 100%;
+    }
+
+    .time-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .time-slot {
+      border: 1px solid #aaa;
+      padding: 8px;
+      text-align: center;
+      border-radius: 6px;
+    }
+
+    .service {
+      border-left: 1px solid #bbb;
+      padding-left: 30px;
+    }
+
+    .service h4 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .service p {
+      text-align: left;
+      margin: 5px 0;
+      color: #333;
+    }
+
+    .btn {
+      background-color: #9c8ffb;
+      border: none;
+      color: #fff;
+      padding: 10px 20px;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 15px;
+      display: inline-block;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background-color: #7b6af0;
+    }
+
+     footer {
+      background: #5b3453;
+      color: #fff;
+      padding: 40px 0 0 0;
+      font-family: sans-serif;
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .footer-column {
+      min-width: 200px;
+      margin-bottom: 25px;
+    }
+    .footer-column h3 {
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      line-height: 2;
+      margin: 0;
+    }
+    .footer-column ul li {
+      font-size: 1em;
+      margin-bottom: 2px;
+      letter-spacing: 0.2px;
+    }
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+    .footer-contact span {
+      display: inline-block;
+      margin-right: 9px;
+      font-size: 1.25em;
+      min-width: 22px;
+    }
+    .footer-divider {
+      margin: 30px 0 20px 0;
+      border: none;
+      border-top: 1px solid #e0c5da;
+    }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 20px;
+      font-size: 0.95em;
+    }
+    .footer-social-icons {
+      display: flex;
+      gap: 12px;
+    }
+    .footer-social-icons span {
+      background: #fff;
+      color: #5b3453;
+      padding: 7px 10px;
+      border-radius: 4px;
+      font-size: 1.35em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer-social-icons i {
+      font-size: 1.1em;
+    }
+    @media (max-width: 800px) {
+      .footer-container {
+        flex-direction: column;
+        gap: 40px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+    a i{
+      font-size: 24px;
+      color: #fff;
+      transition: 0.3s;
+    }
+   
+  </style>
+</head>
+<body>
+
+     <header>
+    <img class="oni" src="logo.png" alt="">
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search" />
+    </div>
+    <a href="signup.html"><i class="fa-solid fa-user"></i></a>
+  </header> <br><br><br>
+
+  <div class="main">
+  <div class="container">
+    <a href="schedule1.html" class="back">← Back</a>
+    <h2>Schedule Your Service</h2>
+    <p>Check Out Our Availability And Book The Date And Time That Works For You</p>
+
+    <div class="row">
+      <div class="column">
+        <label>Date</label>
+        <input type="date" class="date-box" value="2025-05-12">
+        <p>Availability For Monday 12 May</p>
+
+        <div class="time-grid">
+          <div class="time-slot">2:00 am</div>
+          <div class="time-slot">2:30 am</div>
+          <div class="time-slot">3:00 am</div>
+          <div class="time-slot">3:30 am</div>
+          <div class="time-slot">4:00 am</div>
+          <div class="time-slot">4:30 am</div>
+          <div class="time-slot">5:00 am</div>
+          <div class="time-slot">5:30 am</div>
+          <div class="time-slot">6:00 am</div>
+          <div class="time-slot">6:30 am</div>
+        </div>
+      </div>
+
+      
+      <div class="column service">
+        <h4>Bridal Makeup Luxury Package</h4>
+        <p>Rs 25000 Negotiable</p>
+        <p><strong>12 May 2025 At 2:30 AM</strong></p>
+        <p>Client's Place</p>
+        <p>Admin</p>
+        <p>8 Hr</p>
+        <a href="booking.html" class="btn">Request To Book</a>
+      </div>
+    </div>
+  </div>
+  </div> <br><br><br>
+
+  <footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Portfolio</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Services</h3>
+      <ul>
+        <li>Mission</li>
+        <li>Integrations</li>
+        <li>Features</li>
+        <li>Pricing</li>
+        <li>Industries</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Other Links</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Testimonials</li>
+        <li>Privacy Policy</li>
+        <li>Cancellation and Refund</li>
+        <li>Terms of Service</li>
+      </ul>
+    </div>
+    <div class="footer-column footer-contact">
+      <h3>Contact Info</h3>
+      <ul>
+        <li><span><i class="fas fa-map-marker-alt"></i></span>8-2-686/DR/9, Banjara Hills, Hyderabad,<br>Telangana 500034</li>
+        <li><span><i class="fas fa-phone"></i></span>+91-869-011-0011</li>
+        <li><span><i class="fas fa-envelope"></i></span>bookingmyna@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom">
+    <div>© 2008–2025 Makeover booking service. All Rights Reserved</div>
+    <div class="footer-social-icons">
+      <span><i class="fab fa-instagram"></i></span>
+      <span><i class="fab fa-twitter"></i></span>
+      <span><i class="fas fa-envelope"></i></span>
+      <span><i class="fab fa-facebook-f"></i></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

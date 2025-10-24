@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bridal Packages</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #e8d6e1;
+    }
+
+    .oni{
+      width: 80px;
+    }
+
+    header {
+      background-color: #5b2b5d;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      font-weight: 800;
+      font-size: larger;
+    }
+
+    .search-box input {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 3px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px 40px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      border-bottom: 1px solid #ccc;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: 500;
+      position: relative;
+    }
+
+    .nav a.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 100%;
+      height: 2px;
+      background-color: #a02060;
+    }
+
+    .package {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #ccc;
+      padding: 20px 0;
+    }
+
+    .package:last-child {
+      border-bottom: none;
+    }
+
+    .package img {
+      width: 120px;
+      height: 120px;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+
+    .package-info {
+      flex: 1;
+      margin-left: 20px;
+    }
+
+    .package-info h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .package-info p {
+      margin: 5px 0;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .package-details {
+      text-align: right;
+      min-width: 150px;
+    }
+
+    .package-details p {
+      margin: 5px 0;
+      font-weight: 500;
+    }
+
+    .book-btn {
+      display: inline-block;
+      background-color: #a02060;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .book-btn:hover {
+      background-color: #7a1749;
+    }
+
+    @media (max-width: 768px) {
+      .package {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .package-info {
+        margin-left: 0;
+        margin-top: 10px;
+      }
+
+      .package-details {
+        text-align: left;
+        margin-top: 10px;
+      }
+    }
+
+     footer {
+      background: #5b3453;
+      color: #fff;
+      padding: 40px 0 0 0;
+      font-family: sans-serif;
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .footer-column {
+      min-width: 200px;
+      margin-bottom: 25px;
+    }
+    .footer-column h3 {
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      line-height: 2;
+      margin: 0;
+    }
+    .footer-column ul li {
+      font-size: 1em;
+      margin-bottom: 2px;
+      letter-spacing: 0.2px;
+    }
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+    .footer-contact span {
+      display: inline-block;
+      margin-right: 9px;
+      font-size: 1.25em;
+      min-width: 22px;
+    }
+    .footer-divider {
+      margin: 30px 0 20px 0;
+      border: none;
+      border-top: 1px solid #e0c5da;
+    }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 20px;
+      font-size: 0.95em;
+    }
+    .footer-social-icons {
+      display: flex;
+      gap: 12px;
+    }
+    .footer-social-icons span {
+      background: #fff;
+      color: #5b3453;
+      padding: 7px 10px;
+      border-radius: 4px;
+      font-size: 1.35em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer-social-icons i {
+      font-size: 1.1em;
+    }
+    @media (max-width: 800px) {
+      .footer-container {
+        flex-direction: column;
+        gap: 40px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+    a i{
+      font-size: 24px;
+      color: #fff;
+      transition: 0.3s;
+    }
+   
+  </style>
+</head>
+<body>
+    <header>
+    <img class="oni" src="logo.png" alt="">
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search" />
+    </div>
+    <a href="signup.html"><i class="fa-solid fa-user"></i></a>
+  </header>
+
+  <div class="container">
+    <h2>BRIDAL PACKAGES</h2>
+    <div class="nav">
+      <a href="#">ALL SERVICES</a>
+      <a href="#" class="active">BRIDAL PACKAGES</a>
+      <a href="#">PARTY MAKEUP PACKAGES</a>
+      <a href="#">SAREE DRAPING</a>
+      <a href="#">HAIRSTYLING</a>
+    </div>
+
+    <div class="package">
+      <img src="p3.jpg" alt="Luxury Bridal">
+      <div class="package-info">
+        <h3>Bridal Makeup Luxury Package</h3>
+        <p>Indulge In Bridal Elegance: Experience Our Luxury Makeup Package!</p>
+      </div>
+      <div class="package-details">
+        <p>8 Hr</p>
+        <p>Rs 25000 Negotiable</p>
+        <a href="booknow.html" class="book-btn">BOOK NOW</a>
+      </div>
+    </div>
+
+    <div class="package">
+      <img src="p1.jpg" alt="Premium Bridal">
+      <div class="package-info">
+        <h3>Bridal Makeup Premium Package</h3>
+        <p>Unleash Your Bridal Beauty: Experience The Premium Makeup Package!</p>
+      </div>
+      <div class="package-details">
+        <p>6 Hr</p>
+        <p>Rs 18000 Negotiable</p>
+        <a href="booknow.html" class="book-btn">BOOK NOW</a>
+      </div>
+    </div>
+
+    <div class="package">
+      <img src="p2.jpg" alt="Basic Bridal">
+      <div class="package-info">
+        <h3>Basic Bridal Makeup Package</h3>
+        <p>Simply Beautiful: Discover Our Basic Bridal Makeup Package!</p>
+      </div>
+      <div class="package-details">
+        <p>2 Hr</p>
+        <p>Rs 12000 Negotiable</p>
+        <a href="booknow.html" class="book-btn">BOOK NOW</a>
+      </div>
+    </div>
+  </div>
+
+   <footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Portfolio</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Services</h3>
+      <ul>
+        <li>Mission</li>
+        <li>Integrations</li>
+        <li>Features</li>
+        <li>Pricing</li>
+        <li>Industries</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Other Links</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Testimonials</li>
+        <li>Privacy Policy</li>
+        <li>Cancellation and Refund</li>
+        <li>Terms of Service</li>
+      </ul>
+    </div>
+    <div class="footer-column footer-contact">
+      <h3>Contact Info</h3>
+      <ul>
+        <li><span><i class="fas fa-map-marker-alt"></i></span>8-2-686/DR/9, Banjara Hills, Hyderabad,<br>Telangana 500034</li>
+        <li><span><i class="fas fa-phone"></i></span>+91-869-011-0011</li>
+        <li><span><i class="fas fa-envelope"></i></span>bookingmyna@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom">
+    <div>© 2008–2025 Makeover booking service. All Rights Reserved</div>
+    <div class="footer-social-icons">
+      <span><i class="fab fa-instagram"></i></span>
+      <span><i class="fab fa-twitter"></i></span>
+      <span><i class="fas fa-envelope"></i></span>
+      <span><i class="fab fa-facebook-f"></i></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

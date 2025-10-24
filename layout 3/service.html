@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Section</title>
+    
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body{
+            background: #e9d8e3;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+         .oni{
+      width: 80px;
+    }
+
+    header {
+      background-color: #5b2b5d;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      font-weight: 800;
+      font-size: larger;
+    }
+
+    .search-box input {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 3px;
+    }
+        .service-section{
+            max-width: 1600px;
+            margin: 0 auto;
+            padding:40px 15px;
+            text-align: center;            
+        }
+        .service-section h2{
+            margin-bottom: 32px;
+            font-size: 1.6em;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .cards-grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .service-card{
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 4px 12px rgba(40 ,0,50,0.13),0 1.5px 6px rgba(40,0,50,0.5);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: box-shadow 0,2s;
+            padding: 0 0 32px 0;
+        }
+        .card-image{
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background: #e0c2da;
+        }
+        .card-title{
+            font-weight: bold;
+            font-size: 1.15em;
+            margin: 16px 0 8px 0;
+        }
+        .card-desc{
+            font-size: 1em;
+            padding: 0 10px;
+            margin-bottom: 18px;
+            color: #333;
+            min-height: 62px;
+            line-height: 1.4;
+        }
+        .book-btn{
+            display: inline-block;
+            margin: 8px;
+            background: #763469;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 10px 28px;
+            font-size: 1em;
+            font-weight: 500;
+            box-shadow: 0 2px 4px rgba(60,0,30,0.07);
+            cursor: pointer;
+            transition: background 0.15s;
+            letter-spacing: 1px;
+            text-decoration: none;
+            outline: none;
+        }
+        .book-btn :hover, .book-btn :focus{
+            background: #a04b97;
+        }
+        @media (max-width:900px){
+            .cards-grid{grid-template-columns: 1fr, 1fr;}
+            .card-image{height: 180px;}
+        }
+        @media(max-width:600px){
+            .cards-grid{grid-template-columns: 1fr;}
+            .service-section{height: 180px;}
+        }
+
+        footer {
+      background: #5b3453;
+      color: #fff;
+      padding: 40px 0 0 0;
+      font-family: sans-serif;
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .footer-column {
+      min-width: 200px;
+      margin-bottom: 25px;
+    }
+    .footer-column h3 {
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      line-height: 2;
+      margin: 0;
+    }
+    .footer-column ul li {
+      font-size: 1em;
+      margin-bottom: 2px;
+      letter-spacing: 0.2px;
+    }
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+    .footer-contact span {
+      display: inline-block;
+      margin-right: 9px;
+      font-size: 1.25em;
+      min-width: 22px;
+    }
+    .footer-divider {
+      margin: 30px 0 20px 0;
+      border: none;
+      border-top: 1px solid #e0c5da;
+    }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 20px;
+      font-size: 0.95em;
+    }
+    .footer-social-icons {
+      display: flex;
+      gap: 12px;
+    }
+    .footer-social-icons span {
+      background: #fff;
+      color: #5b3453;
+      padding: 7px 10px;
+      border-radius: 4px;
+      font-size: 1.35em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer-social-icons i {
+      font-size: 1.1em;
+    }
+    @media (max-width: 800px) {
+      .footer-container {
+        flex-direction: column;
+        gap: 40px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+    a i{
+      font-size: 24px;
+      color: #fff;
+      transition: 0.3s;
+    }
+   
+
+    </style>
+</head>
+<body>
+     <header>
+    <img class="oni" src="logo.png" alt="">
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search" />
+    </div>
+    <a href="signup.html"><i class="fa-solid fa-user"></i></a>
+  </header>
+
+    <div class="service-section">
+        <h2>SERVICES</h2>
+        <div class="cards-grid">
+            <div class="service-card">
+                <img src="pic1.jpg" alt="" class="card-image">
+                <div class="card-title">Bridal Makeup</div>
+                <div class="card-desc">
+                    An exceptional Bridal Makeup, Hairdressing, Outfit, And Jwellery Make You Dazzling On Life's Unforgettable day At The Wedding
+                </div>
+                <a href="bridal.html" class="book-btn">BOOK NOW</a>
+            </div>
+            <div class="service-card">
+                <img src="pic2.jpg" alt="" class="card-image">
+                <div class="card-title">Party Makeup</div>
+                <div class="card-desc">
+                    Parties play a significant role in every women life. Females are over the moon and pen down plans to get ready ideally 
+                </div>
+                <a href="bridal.html" class="book-btn">BOOK NOW</a>
+            </div>
+            <div class="service-card">
+                <img src="pic3.jpg" alt="" class="card-image">
+                <div class="card-title">Saree Draping</div>
+                <div class="card-desc">
+                    The ethnic and most prevalent traditional wear for any indian woman is the saree every indian women loves to drape a saree
+                </div>
+                <a href="bridal.html" class="book-btn">BOOK NOW</a>
+            </div>
+            <div class="service-card">
+                <img src="pic4.jpg" alt="" class="card-image">
+                <div class="card-title">Hairstyling</div>
+                <div class="card-desc">
+                    Holding hands with a professional hairstylist is essential whether it's a wedding party , or updating looks a hairstylist helpes you
+                </div>
+                <a href="bridal.html" class="book-btn">BOOK NOW</a>
+            </div>
+            <div class="service-card">
+                <img src="pic5.jpeg" alt="" class="card-image">
+                <div class="card-title">Bridal Makeup Family Package</div>
+                <div class="card-desc">
+                     A wedding is an extraordinary occasion and the most awaited day for any individual in life, weddings indeexd tigger.
+                </div>
+                <a href="bridal.html" class="book-btn">BOOK NOW</a>
+            </div>
+            <div class="service-card">
+                <img src="pic6.jpg" alt="" class="card-image">
+                <div class="card-title">Party Makeup Bulk Package</div>
+                <div class="card-desc">
+                    Makeup adds beauty to life and is an indispensable part of womnen life women have been more conscious about.
+                </div>
+                <a href="bridal.html" class="book-btn">BOOK NOW</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Portfolio</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Services</h3>
+      <ul>
+        <li>Mission</li>
+        <li>Integrations</li>
+        <li>Features</li>
+        <li>Pricing</li>
+        <li>Industries</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Other Links</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Testimonials</li>
+        <li>Privacy Policy</li>
+        <li>Cancellation and Refund</li>
+        <li>Terms of Service</li>
+      </ul>
+    </div>
+    <div class="footer-column footer-contact">
+      <h3>Contact Info</h3>
+      <ul>
+        <li><span><i class="fas fa-map-marker-alt"></i></span>8-2-686/DR/9, Banjara Hills, Hyderabad,<br>Telangana 500034</li>
+        <li><span><i class="fas fa-phone"></i></span>+91-869-011-0011</li>
+        <li><span><i class="fas fa-envelope"></i></span>bookingmyna@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom">
+    <div>© 2008–2025 Makeover booking service. All Rights Reserved</div>
+    <div class="footer-social-icons">
+      <span><i class="fab fa-instagram"></i></span>
+      <span><i class="fab fa-twitter"></i></span>
+      <span><i class="fas fa-envelope"></i></span>
+      <span><i class="fab fa-facebook-f"></i></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
